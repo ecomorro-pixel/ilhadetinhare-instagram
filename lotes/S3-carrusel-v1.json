@@ -1,0 +1,117 @@
+{
+  "id": "S3-carrusel-v1",
+  "tipo": "carrusel",
+  "pilar": "Island Guide",
+  "publicar": "2026-12-16T10:00:00-03:00",
+  "caption": "Three places, three different days. Morro is the postcard: restaurants, nightlife and beaches in one place. Gamboa is the quiet side, on foot through the forest with a clay ritual, or by canoe at golden hour. Garapuá is the long day out: a 4x4 ride, a quiet beach and kayaks through the mangrove.\n\nNot sure which one fits your trip? Send us your dates and what you enjoy, and our local team will help you plan it.\n\nWhatsApp +55 75 99715-4100 · link in bio\n\n#MorroDeSaoPaulo #IlhaDeTinhare #Garapua #Gamboa #Bahia #KayakAdventures",
+  "laminas": [
+    {
+      "plantilla": "portada",
+      "campos": {
+        "label": "Island Guide",
+        "title": "Morro, Gamboa or *Garapuá*: where should you go?",
+        "subtitle": "Three ways to spend a day around the island",
+        "photo": "gamboa-canoa-atardecer.jpg",
+        "alt": "Silhouette of an ocean canoe with paddlers against an orange sunset",
+        "foco": "50% 100%"
+      }
+    },
+    {
+      "plantilla": "contenido-foto",
+      "campos": {
+        "num": "01",
+        "label": "Morro de São Paulo",
+        "title": "The *postcard*",
+        "body": "Restaurants, parties and beaches, all in one place. Best for people who like to eat out, go out and move between beaches.",
+        "photo": "morro-tercera-praia-aerea.jpg",
+        "alt": "Aerial view of Morro de São Paulo village, turquoise sea and the lighthouse hill",
+        "foco": "50% 45%"
+      }
+    },
+    {
+      "plantilla": "contenido-foto",
+      "campos": {
+        "num": "02",
+        "label": "Gamboa on foot",
+        "title": "Forest, waterfall and *natural clay*",
+        "body": "Fonte do Céu Experience: a guided walk through the Atlantic Forest, the waterfall, Gamboa beach and a natural clay ritual. About 4 to 5 hours, small shared groups of up to 8, departing at 08:00 and 13:00. Best for calm, nature and a slower day.",
+        "photo": "gamboa-arcilla-fonte-do-ceu.jpg",
+        "alt": "A man applying natural clay to his face against a golden cliff",
+        "foco": "50% 28%"
+      }
+    },
+    {
+      "plantilla": "contenido-foto",
+      "campos": {
+        "num": "03",
+        "label": "Gamboa by canoe",
+        "title": "Golden hour on an *ocean canoe*",
+        "body": "About 90 minutes with an hour of paddling, with a local guide. Best for a calm but active evening on the water.",
+        "photo": "gamboa-acantilado-atardecer.jpg",
+        "alt": "A pale cliff covered in forest above calm water at sunset",
+        "foco": "50% 45%"
+      }
+    },
+    {
+      "plantilla": "contenido-foto",
+      "campos": {
+        "num": "04",
+        "label": "Garapuá",
+        "title": "A long, quiet *bay*",
+        "body": "Coconut palms and turquoise water, away from the crowds. Best for a full day of nature.",
+        "photo": "garapua-bahia-aerea.jpg",
+        "alt": "Aerial view of Garapuá bay with turquoise water and coconut palms",
+        "foco": "50% 50%"
+      }
+    },
+    {
+      "plantilla": "contenido-foto",
+      "campos": {
+        "num": "05",
+        "label": "Garapuá, the road",
+        "title": "Getting there is *part of it*",
+        "body": "A 4x4 from Morro, a stop at Praia do Encanto, then free time on the beach.",
+        "photo": "garapua-4x4-playa.jpg",
+        "alt": "A green Toyota 4x4 with passengers parked on the beach under a tree",
+        "foco": "50% 55%"
+      }
+    },
+    {
+      "plantilla": "contenido-foto",
+      "campos": {
+        "num": "06",
+        "label": "Garapuá, the mangrove",
+        "title": "Kayak through *crystal-clear* mangrove",
+        "body": "The part most people remember. Shallow, clear water between the roots.",
+        "photo": "garapua-kayak-manglar.jpg",
+        "alt": "Yellow kayaks paddling through clear water between mangrove trees",
+        "foco": "50% 55%"
+      }
+    },
+    {
+      "plantilla": "contenido",
+      "campos": {
+        "num": "07",
+        "label": "Quick guide",
+        "title": "Which one fits *your day*?",
+        "body": "Morro: restaurants, nightlife and beaches. Gamboa: forest and clay on foot, or sunset by canoe. Garapuá: a full day out in nature."
+      }
+    },
+    {
+      "plantilla": "contenido",
+      "campos": {
+        "num": "08",
+        "label": "Getting there",
+        "title": "How to *get there*",
+        "body": "Gamboa: on the Fonte do Céu trail, on foot along the beach when the tide allows, or by short local boat. Garapuá: a 4x4 from Morro, around 7 hours round trip, leaving about 10:00. Time depends on the tide."
+      }
+    },
+    {
+      "plantilla": "cierre",
+      "campos": {
+        "title": "Not sure *which one to pick*?",
+        "body": "Tell us how many days you have and what you like. We will help you choose."
+      }
+    }
+  ]
+}

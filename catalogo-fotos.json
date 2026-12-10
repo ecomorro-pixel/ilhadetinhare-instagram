@@ -119,7 +119,7 @@
       "original": "tercera praia (Morro de São Paulo, frente del pueblo, vista aérea)",
       "categoria": "pueblo-playa",
       "usar": true,
-      "en_repo": false,
+      "en_repo": true,
       "drive_id": "1_pQDo1Q6TJ7z7_49SNnAEIa9ZeVdHt-i",
       "palabras": [
         "morro de são paulo",
@@ -131,7 +131,9 @@
         "tinhare"
       ],
       "credito": "",
-      "usada_en": [],
+      "usada_en": [
+        "S3-carrusel"
+      ],
       "origen": "Drive: fotos Rama / Rodrigo drone",
       "nota": ""
     },
@@ -549,6 +551,113 @@
       "nota": "",
       "usada_en": [
         "S4-carrusel-trilha"
+      ]
+    },
+    {
+      "foto": "gamboa-canoa-atardecer.jpg",
+      "original": "Gamboa canoa oceánica al atardecer (frame de edit.mov, Drive Canoa Havaiana - Gamboa)",
+      "categoria": "costa",
+      "usar": true,
+      "en_repo": true,
+      "drive_id": "",
+      "palabras": [
+        "gamboa",
+        "canoe",
+        "sunset"
+      ],
+      "credito": "",
+      "nota": "",
+      "usada_en": [
+        "S3-carrusel"
+      ]
+    },
+    {
+      "foto": "gamboa-acantilado-atardecer.jpg",
+      "original": "Acantilado de Gamboa al atardecer visto desde el agua (frame de edit.mov)",
+      "categoria": "costa",
+      "usar": true,
+      "en_repo": true,
+      "drive_id": "",
+      "palabras": [
+        "gamboa",
+        "cliff",
+        "sunset"
+      ],
+      "credito": "",
+      "nota": "",
+      "usada_en": [
+        "S3-carrusel"
+      ]
+    },
+    {
+      "foto": "gamboa-arcilla-fonte-do-ceu.jpg",
+      "original": "Ritual de arcilla natural, Fonte do Céu (frame IMG_3193, material de Cata, autorizado)",
+      "categoria": "trilha",
+      "usar": true,
+      "en_repo": true,
+      "drive_id": "",
+      "palabras": [
+        "fonte do céu",
+        "clay",
+        "gamboa"
+      ],
+      "credito": "",
+      "nota": "",
+      "usada_en": [
+        "S3-carrusel"
+      ]
+    },
+    {
+      "foto": "garapua-bahia-aerea.jpg",
+      "original": "Bahía de Garapuá vista de dron con cartel (carpeta Raizes Garapuá)",
+      "categoria": "costa",
+      "usar": true,
+      "en_repo": true,
+      "drive_id": "",
+      "palabras": [
+        "garapuá",
+        "bay",
+        "aerial"
+      ],
+      "credito": "",
+      "nota": "",
+      "usada_en": [
+        "S3-carrusel"
+      ]
+    },
+    {
+      "foto": "garapua-4x4-playa.jpg",
+      "original": "Toyota Hilux 4x4 con pasajeros en la playa (Raizes Garapuá, clientes autorizados)",
+      "categoria": "transfer",
+      "usar": true,
+      "en_repo": true,
+      "drive_id": "",
+      "palabras": [
+        "garapuá",
+        "4x4"
+      ],
+      "credito": "",
+      "nota": "",
+      "usada_en": [
+        "S3-carrusel"
+      ]
+    },
+    {
+      "foto": "garapua-kayak-manglar.jpg",
+      "original": "Kayaks amarillos en el manglar cristalino de Garapuá (Raizes Garapuá)",
+      "categoria": "mar",
+      "usar": true,
+      "en_repo": true,
+      "drive_id": "",
+      "palabras": [
+        "garapuá",
+        "kayak",
+        "mangrove"
+      ],
+      "credito": "",
+      "nota": "",
+      "usada_en": [
+        "S3-carrusel"
       ]
     }
   ]

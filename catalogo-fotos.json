@@ -659,6 +659,25 @@
       "usada_en": [
         "S3-carrusel"
       ]
+    },
+    {
+      "foto": "morro-cais-llegada.jpg",
+      "original": "Cuadro del reel llegada-en-barco-v1 (material de Cata)",
+      "categoria": "pueblo-puerto",
+      "usar": true,
+      "en_repo": true,
+      "drive_id": "",
+      "palabras": [
+        "morro de são paulo",
+        "pier",
+        "arrival",
+        "boat"
+      ],
+      "credito": "",
+      "nota": "La escena también sale en el reel Arriving by boat",
+      "usada_en": [
+        "S3-unico"
+      ]
     }
   ]
 }

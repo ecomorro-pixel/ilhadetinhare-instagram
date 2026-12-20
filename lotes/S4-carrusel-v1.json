@@ -1,0 +1,17 @@
+{
+  "id": "S4-carrusel-v1",
+  "tipo": "carrusel",
+  "pilar": "What to do",
+  "publicar": "2026-12-29T10:00:00-03:00",
+  "caption": "Three days is enough to see very different sides of the island, without rushing.\n\nDay one for Morro itself, by foot and by kayak. Day two for the forest and the clay cliffs of Gamboa. Day three for Garapuá, by 4x4 and through the mangrove. And if the sea is calling, swap one for a snorkel morning.\n\nNo rush. Just island time.\n\nSend us your arrival date and we'll help you plan your days. WhatsApp +55 75 99715-4100 · link in bio\n\n#MorroDeSaoPaulo #IlhaDeTinhare #ThingsToDo #Bahia",
+  "laminas": [
+    {"plantilla": "portada", "campos": {"label": "What to do", "title": "What to do in *3 days* in Morro de São Paulo", "subtitle": "An easy plan, at island pace", "photo": "morro-quarta-praia-aerea.jpg", "alt": "Aerial view of Fourth Beach with reef and coconut palms", "foco": "50% 50%"}},
+    {"plantilla": "contenido-foto", "campos": {"num": "01", "label": "Day 1", "title": "Get to *know Morro*", "body": "Start with Morro Walk & Clear Kayak: a private guided walk through the village, then a transparent kayak over the clear water of Third Beach. No experience needed.", "photo": "morro-kayak-transparente.jpg", "alt": "Two people in a transparent kayak on clear water", "foco": "50% 52%"}},
+    {"plantilla": "contenido", "campos": {"num": "02", "label": "Day 1, after dark", "title": "Stay out *in Morro*", "body": "Restaurants, parties and beaches in one place. Eat out, go out, take your time."}},
+    {"plantilla": "contenido-foto", "campos": {"num": "03", "label": "Day 2", "title": "The *quiet side*", "body": "Fonte do Céu Experience: Atlantic Forest, the waterfall, Gamboa beach and a natural clay ritual. About 4 to 5 hours, departing at 08:00 or 13:00.", "photo": "gamboa-mirante-mata.jpg", "alt": "View over the Atlantic Forest canopy under a blue sky", "foco": "50% 45%"}},
+    {"plantilla": "contenido-foto", "campos": {"num": "04", "label": "Day 3", "title": "A *full day* out", "body": "A 4x4 to Garapuá, a stop at Praia do Encanto, free time on the beach and a kayak through the mangrove. About 7 hours, leaving around 10:00.", "photo": "garapua-manglar-agua.jpg", "alt": "Three friends standing in clear water under a mangrove tree", "foco": "50% 48%"}},
+    {"plantilla": "contenido-foto", "campos": {"num": "05", "label": "Or swap a day", "title": "Rather be *in the water*?", "body": "A snorkel morning over natural pools and coral: about 3 hours, up to 6 people, PADI-certified instructor. No diving certification needed.", "photo": "mergulho-coral.jpg", "alt": "Coral on the reef seen underwater", "foco": "50% 55%"}},
+    {"plantilla": "contenido", "campos": {"num": "06", "label": "Before you book", "title": "The *tide* sets the plan", "body": "Some outings depend on the tide, so the order of your days can change. Tell us your dates and we'll arrange it."}},
+    {"plantilla": "cierre", "campos": {"title": "Want help building *your 3 days*?", "body": "Send us your dates and what you enjoy. Our local team will put it together with you."}}
+  ]
+}

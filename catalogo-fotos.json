@@ -142,7 +142,7 @@
       "original": "4ta praia (Quarta Praia, Morro de São Paulo, arrecife y palmeral)",
       "categoria": "playa",
       "usar": true,
-      "en_repo": false,
+      "en_repo": true,
       "drive_id": "11amOt0yC7jEqPcBujIRBWvy0jspQPg3V",
       "palabras": [
         "quarta praia",
@@ -154,7 +154,9 @@
         "tinhare"
       ],
       "credito": "",
-      "usada_en": [],
+      "usada_en": [
+        "S4-carrusel-3dias"
+      ],
       "origen": "Drive: fotos Rama / Rodrigo drone",
       "nota": ""
     },
@@ -677,6 +679,70 @@
       "nota": "La escena también sale en el reel Arriving by boat",
       "usada_en": [
         "S3-unico"
+      ]
+    },
+    {
+      "foto": "morro-kayak-transparente.jpg",
+      "original": "Cuadro del reel kayak-sensual-v1",
+      "categoria": "mar",
+      "usar": true,
+      "en_repo": true,
+      "drive_id": "",
+      "palabras": [
+        "morro de são paulo"
+      ],
+      "credito": "",
+      "nota": "",
+      "usada_en": [
+        "S4-carrusel-3dias"
+      ]
+    },
+    {
+      "foto": "gamboa-mirante-mata.jpg",
+      "original": "Mirador sobre la Mata Atlántica, IMG_3119 (material de Cata)",
+      "categoria": "trilha",
+      "usar": true,
+      "en_repo": true,
+      "drive_id": "",
+      "palabras": [
+        "morro de são paulo"
+      ],
+      "credito": "",
+      "nota": "",
+      "usada_en": [
+        "S4-carrusel-3dias"
+      ]
+    },
+    {
+      "foto": "garapua-manglar-agua.jpg",
+      "original": "Tres clientes en el manglar de Garapuá (Raizes Garapuá, autorizados)",
+      "categoria": "mar",
+      "usar": true,
+      "en_repo": true,
+      "drive_id": "",
+      "palabras": [
+        "morro de são paulo"
+      ],
+      "credito": "",
+      "nota": "",
+      "usada_en": [
+        "S4-carrusel-3dias"
+      ]
+    },
+    {
+      "foto": "mergulho-coral.jpg",
+      "original": "Coral, cuadro del reel snorkel-clientes-v1",
+      "categoria": "mar",
+      "usar": true,
+      "en_repo": true,
+      "drive_id": "",
+      "palabras": [
+        "morro de são paulo"
+      ],
+      "credito": "",
+      "nota": "",
+      "usada_en": [
+        "S4-carrusel-3dias"
       ]
     }
   ]

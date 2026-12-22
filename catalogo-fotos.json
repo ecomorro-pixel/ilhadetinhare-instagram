@@ -744,6 +744,25 @@
       "usada_en": [
         "S4-carrusel-3dias"
       ]
+    },
+    {
+      "foto": "volta-piscinas-aerea.jpg",
+      "original": "Cuadro de dron de 'volta ilha video.mp4' (Day Tours/Volta Ilha)",
+      "categoria": "mar",
+      "usar": true,
+      "en_repo": true,
+      "drive_id": "",
+      "palabras": [
+        "volta ilha",
+        "natural pools",
+        "boat",
+        "aerial"
+      ],
+      "credito": "",
+      "nota": "720 px de origen; video de otro operador (Dinâmica Tours)",
+      "usada_en": [
+        "S4-unico-volta"
+      ]
     }
   ]
 }

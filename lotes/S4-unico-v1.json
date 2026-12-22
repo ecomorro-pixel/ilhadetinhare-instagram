@@ -1,0 +1,10 @@
+{
+  "id": "S4-unico-v1",
+  "tipo": "unico",
+  "pilar": "What to do",
+  "publicar": "2027-01-05T10:00:00-03:00",
+  "caption": "Some days are for seeing it all from the water.\n\nThe Volta Ilha Tinharé is a full-day boat trip of about 8 hours. It leaves around 09:30 and returns around 17:00, with stops at Garapuá, Moreré, Cueira, Boca da Barra, Canavieiras and historic Cairu. The order changes with the tide, the weather and the captain's call.\n\nPick-up and a local guide in Portuguese are included. Lunch and drinks are not. It is not recommended during pregnancy or for people with reduced mobility.\n\nSend us your date and we'll help you plan it with our local team. WhatsApp +55 75 99715-4100 · link in bio\n\n#MorroDeSaoPaulo #IlhaDeTinhare #VoltaAIlha #Bahia",
+  "laminas": [
+    {"plantilla": "unico-oscuro", "campos": {"intro": "One boat, one long day.", "title": "Around *the island*", "cierre": "Natural beaches, village life and historic Cairu, with a local guide. Ask us about the Volta Ilha.", "photo": "volta-piscinas-aerea.jpg", "alt": "Aerial view of a boat in the natural pools surrounded by reef", "foco": "50% 45%"}}
+  ]
+}
